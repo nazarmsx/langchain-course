@@ -21,7 +21,7 @@ Born into the wealthy Musk family in Pretoria, South Africa, Musk emigrated to C
         template=summary_template,
     )
 
-    llm = ChatOpenAI(model="gpt-4o-mini", temperature=0)
+    llm = ChatOpenAI(model="gpt-5-mini", temperature=0)
     chain = prompt | llm
     response = chain.invoke(input={"information": information})
     print(response.content)
